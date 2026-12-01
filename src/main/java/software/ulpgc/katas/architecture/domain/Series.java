@@ -16,5 +16,9 @@ public record Series(int[] values) {
     public int last() {
         return values[values.length-1];
     }
+
+    public int size() {
+        return values.length;
+    }
 }
 
